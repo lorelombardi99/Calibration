@@ -1,6 +1,7 @@
 # No-arbitrage constrained calibration of Heston and double Heston models on FX data
 
 MATLAB code for calibrating the Heston and double Heston stochastic volatility models to a EUR/USD option surface, with and without static no-arbitrage constraints (calendar spread, vertical spread, butterfly spread, local volatility/Dupire), on both the vega-weighted option price and the implied volatility. This is the code behind the results in the accompanying paper.
+See: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7855220
 
 ## Requirements
 
